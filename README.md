@@ -1,102 +1,33 @@
-<!-- Dark Modern Wave Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=210&section=header&text=Kyaw%20Zin%20Latt&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20Backend%20Developer%20%7C%20Spring%20Boot%20-%20Microservices&descAlignY=62&descSize=16" width="100%" alt="Kyaw Zin Latt Banner" />
-</p>
+# Kyaw Zin Latt
 
-<p align="center">
-  <a href="https://github.com/kyawzinlatt-714">
-    <img src="https://img.shields.io/badge/Focus-Java%20%26%20Spring%20Ecosystem-1e3a8a?style=flat-square&logo=spring&logoColor=6DB33F" alt="Focus" />
-  </a>
-  <a href="https://github.com/kyawzinlatt-714?tab=repositories">
-    <img src="https://img.shields.io/badge/Architecture-Microservices%20%26%20Saga-0f172a?style=flat-square&logo=rabbitmq&logoColor=FF6600" alt="Architecture" />
-  </a>
-  <a href="mailto:lattkyawzin932@gmail.com">
-    <img src="https://img.shields.io/badge/Open%20To-Backend%20Opportunities-06b6d4?style=flat-square&logo=gmail&logoColor=white" alt="Open To Work" />
-  </a>
-</p>
+Java Backend Developer focused on Spring Boot, relational data modeling, and microservices architecture.
 
----
+I work primarily with Java, Spring Boot, Spring Cloud, Spring Security (JWT and OAuth2), Spring Data JPA, MySQL, RabbitMQ, and Redis.
 
-### 👨‍💻 About Me
+## Projects
 
-Hi, I'm **Kyaw Zin Latt** — a **Java Backend Developer** passionate about designing clean, reliable, and scalable server-side systems.
+### [saga-microservices](https://github.com/kyawzinlatt-714/saga-microservices)
+Multi-service e-commerce application implementing the Saga pattern with RabbitMQ choreography and compensating rollbacks across Order, Inventory, and Payment services.
+- Stack: Java 25, Spring Boot 4, Spring Cloud (Gateway, Eureka), RabbitMQ, Redis, JWT, MySQL, Thymeleaf
 
-- 🏗️ Building production-style backend architectures with **Java**, **Spring Boot**, **Spring Cloud**, and **Spring Security (JWT / OAuth2)**
-- ⚡ Experienced with **Event-Driven Microservices**, **Saga Pattern** (Choreography & Compensation), **RabbitMQ**, and **Redis**
-- 🗄️ Designing modular domain models & relational databases with **Spring Data JPA**, **Hibernate**, and **MySQL**
-- 🌱 Continuously leveling up in **System Design**, **Distributed Transactions**, and **Cloud-Native Java**
-- 📫 Reach me at **[lattkyawzin932@gmail.com](mailto:lattkyawzin932@gmail.com)**
+### [supplychain-backend](https://github.com/kyawzinlatt-714/supplychain-backend)
+Modular REST API for supply chain operations covering product catalog, warehouse stock-in and putaway allocation, retailer orders, delivery dispatch, and scheduled overdue invoice tracking.
+- Stack: Java 25, Spring Boot 4, Spring Security (OAuth2 Resource Server), Spring Data JPA, MySQL
 
----
+## Learning Archives
 
-### 🛠️ Tech Stack & Tools
+- [spring-bootcamp-17](https://github.com/kyawzinlatt-714/spring-bootcamp-17) — 63 runnable projects covering Spring Core, JDBC, Transactions, JPA, MVC, Spring Security, REST APIs, RabbitMQ, React, and Angular.
+- [java-onestop-batch-17-learn](https://github.com/kyawzinlatt-714/java-onestop-batch-17-learn) — 23 modules covering Core Java, OOP, Creational and Structural Design Patterns, JDBC, Hibernate/JPA, Jakarta Servlet/JSP, and POS apps.
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,redis,rabbitmq,maven,git,github,postman,idea,linux&perline=11" alt="Tech Stack" />
-</p>
+## Technical Stack
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | Java (17 / 21 / 25), SQL |
-| **Frameworks** | Spring Boot, Spring Cloud (Gateway, Eureka), Spring Security (OAuth2, JWT), Spring Data JPA, Hibernate, Thymeleaf |
-| **Messaging & Cache** | RabbitMQ (AMQP), Redis |
-| **Database** | MySQL |
-| **Tools** | Maven, Git, GitHub, Postman, IntelliJ IDEA |
+- **Languages:** Java (17 / 21 / 25), SQL, TypeScript
+- **Backend:** Spring Boot, Spring Cloud, Spring Security (JWT, OAuth2), Spring Data JPA, Hibernate, Jakarta Servlet/JSP
+- **Data & Messaging:** MySQL, RabbitMQ, Redis
+- **Frontend:** React, Angular, Thymeleaf
+- **Build & Tooling:** Maven, Git, IntelliJ IDEA, Postman
 
----
+## Contact
 
-### 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔄 <a href="https://github.com/kyawzinlatt-714/saga-microservices">saga-microservices</a></h3>
-      <p>
-        Event-driven e-commerce microservices system implementing the <b>Saga Pattern</b> with compensating transactions across Order, Inventory, and Payment services.
-      </p>
-      <p>
-        <code>Java 25</code> <code>Spring Boot 4</code> <code>Spring Cloud</code> <code>RabbitMQ</code> <code>Redis</code> <code>JWT</code> <code>MySQL</code>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📦 <a href="https://github.com/kyawzinlatt-714/supplychain-backend">supplychain-backend</a></h3>
-      <p>
-        Modular Supply Chain Management REST API covering Product, Warehouse Putaway, Orders, Logistics Dispatch, and Automated Overdue Billing.
-      </p>
-      <p>
-        <code>Java 25</code> <code>Spring Boot 4</code> <code>OAuth2 Resource Server</code> <code>Spring Data JPA</code> <code>MySQL</code>
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
-### 📊 GitHub Analytics
-
-<p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=kyawzinlatt-714&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kyawzinlatt-714&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=kyawzinlatt-714&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
-</p>
-
----
-
-### 🔗 Connect With Me
-
-<p align="left">
-  <a href="mailto:lattkyawzin932@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/kyawzinlatt-714" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
-<!-- Dark Modern Wave Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1e3a8a,100:0f172a&height=100&section=footer" width="100%" alt="Footer Wave" />
-</p>
+- Email: [lattkyawzin932@gmail.com](mailto:lattkyawzin932@gmail.com)
+- GitHub: [github.com/kyawzinlatt-714](https://github.com/kyawzinlatt-714)
